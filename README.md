@@ -2,9 +2,6 @@
 
 A voice-based AI interview coach. Pick a role, answer questions out loud to an AI interviewer, then get feedback on every answer: what went well, what was missing, and a stronger version.
 
-![Interview Practice Coach screenshot](docs/screenshot.png)
-
-> Replace `docs/screenshot.png` with a screenshot or demo GIF of your own (create the `docs` folder and drop the image in).
 
 ## Features
 
