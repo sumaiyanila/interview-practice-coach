@@ -29,17 +29,6 @@ Browser ──(5) POST /api/feedback(transcript)▶ Next.js route ──▶ Open
 
 Your real API key never leaves the server. The browser only receives a short-lived token that is valid for starting one session.
 
-## Getting started
-
-Requirements: Node.js 18.18+ and an OpenAI API key with access to the Realtime API.
-
-```bash
-npm install
-cp .env.example .env.local   # then add your OPENAI_API_KEY
-npm run dev
-```
-
-Open http://localhost:3000 in Chrome, Edge, Safari or Firefox and allow microphone access. Use headphones to stop the interviewer's voice feeding back into your microphone.
 
 ### Environment variables
 
